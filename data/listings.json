@@ -1,9 +1,54 @@
 {
-  "generatedAt": "2026-12-27T17:40:03.544Z",
+  "generatedAt": "2026-12-28T21:35:11.919Z",
   "source": "https://www.dreamworkhq.com",
   "list": "Python-Developer-Jobs",
   "count": 600,
   "listings": [
+    {
+      "id": "5229cd59-3d85-45b7-9919-726008165f49",
+      "title": "AI Engineer (Forward Deployed, Python, English)",
+      "company": "CMA CGM Group",
+      "companyDomain": "cevalogistics.com",
+      "location": null,
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "ai_first",
+      "postedAt": "2026-12-28T00:00:00.000Z",
+      "firstIndexedAt": "2026-12-28T15:03:33.207Z",
+      "url": "https://www.dreamworkhq.com/job/5229cd59-3d85-45b7-9919-726008165f49?utm_source=github&utm_campaign=gh-python-developer-jobs"
+    },
+    {
+      "id": "37912f31-36b8-4f4a-a8e7-d8abdc27369f",
+      "title": "Python Engineer – Payments Automation",
+      "company": "P3 Alpha",
+      "companyDomain": "p3alpha.com",
+      "location": "Europe",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-28T12:04:48.686Z",
+      "firstIndexedAt": "2026-12-28T10:34:53.490Z",
+      "url": "https://www.dreamworkhq.com/job/37912f31-36b8-4f4a-a8e7-d8abdc27369f?utm_source=github&utm_campaign=gh-python-developer-jobs"
+    },
+    {
+      "id": "95047213-4fca-4670-a9b6-e9f7ac134331",
+      "title": "Real-Time Communications Engineer (LiveKit, Python)",
+      "company": "Linkup ST",
+      "companyDomain": "linkup.st",
+      "location": "Europe",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-28T11:08:48.055Z",
+      "firstIndexedAt": "2026-12-28T09:19:51.381Z",
+      "url": "https://www.dreamworkhq.com/job/95047213-4fca-4670-a9b6-e9f7ac134331?utm_source=github&utm_campaign=gh-python-developer-jobs"
+    },
     {
       "id": "f6a5e18e-12eb-40c5-8ba4-afa608734775",
       "title": "Lead Software Engineer - Java/Python, AI/ML",
@@ -1050,7 +1095,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-23T12:16:56.155Z",
+      "postedAt": "2026-12-23T12:41:39.424Z",
       "firstIndexedAt": "2026-12-24T14:50:12.819Z",
       "url": "https://www.dreamworkhq.com/job/3a8a4360-f3a6-433a-9dc0-e14ea93c8443?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -1500,7 +1545,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-24T07:16:42.953Z",
+      "postedAt": "2026-12-23T19:46:34.769Z",
       "firstIndexedAt": "2026-12-23T20:38:42.426Z",
       "url": "https://www.dreamworkhq.com/job/0e718451-888d-4a54-9b41-c2da2d81c1ba?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -1545,7 +1590,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-24T07:33:29.708Z",
+      "postedAt": "2026-12-23T18:54:21.448Z",
       "firstIndexedAt": "2026-12-23T16:26:14.997Z",
       "url": "https://www.dreamworkhq.com/job/03957a20-3185-4c40-a16a-eae009ed194e?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -1560,7 +1605,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-24T07:33:29.708Z",
+      "postedAt": "2026-12-23T18:54:21.448Z",
       "firstIndexedAt": "2026-12-23T16:26:14.997Z",
       "url": "https://www.dreamworkhq.com/job/0fa3364b-c5bc-437d-a9d3-84f04d0ed34f?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -1575,7 +1620,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-24T07:33:29.708Z",
+      "postedAt": "2026-12-23T18:54:21.448Z",
       "firstIndexedAt": "2026-12-23T16:26:14.997Z",
       "url": "https://www.dreamworkhq.com/job/3c9876aa-b8dd-44e2-acb4-8f39640a6ed3?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -1590,7 +1635,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-24T07:33:29.708Z",
+      "postedAt": "2026-12-23T18:54:21.448Z",
       "firstIndexedAt": "2026-12-23T16:26:14.997Z",
       "url": "https://www.dreamworkhq.com/job/fbbc6ee0-1c68-42e2-9f19-56afa9acae03?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -1770,7 +1815,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-22T16:03:47.119Z",
+      "postedAt": "2026-12-22T18:01:26.083Z",
       "firstIndexedAt": "2026-12-23T04:03:49.500Z",
       "url": "https://www.dreamworkhq.com/job/5fda23c8-4cac-4bac-ad46-187bd5c10101?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -2334,7 +2379,7 @@
       "title": "Python/Django Web Developer",
       "company": "Sperton Global AS",
       "companyDomain": "sperton.com",
-      "location": "Kuala Lumpur, Malaysia, MY",
+      "location": "Kuala Lumpur, Malaysia, Malaysia",
       "remoteType": null,
       "salaryMin": null,
       "salaryMax": null,
@@ -2430,7 +2475,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-22T14:35:21.885Z",
+      "postedAt": "2026-12-22T20:33:52.786Z",
       "firstIndexedAt": "2026-12-22T21:32:17.648Z",
       "url": "https://www.dreamworkhq.com/job/8f41a545-8c0a-4d18-b800-7af5ae91f4e9?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -2445,7 +2490,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-22T12:25:42.018Z",
+      "postedAt": "2026-12-23T06:25:42.245Z",
       "firstIndexedAt": "2026-12-22T21:20:48.881Z",
       "url": "https://www.dreamworkhq.com/job/47894174-a844-4b4d-a630-8af74883fd55?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -2550,7 +2595,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-23T07:33:29.708Z",
+      "postedAt": "2026-12-22T18:54:21.448Z",
       "firstIndexedAt": "2026-12-22T20:20:04.621Z",
       "url": "https://www.dreamworkhq.com/job/0b9d9faf-0799-4c8f-9e06-21de8e83454b?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -2565,7 +2610,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-23T07:33:29.708Z",
+      "postedAt": "2026-12-22T18:54:21.448Z",
       "firstIndexedAt": "2026-12-22T20:20:04.621Z",
       "url": "https://www.dreamworkhq.com/job/b5ce9fea-b68c-47b7-98a6-ccd26bd6be52?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -2865,39 +2910,9 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-21T21:33:11.294Z",
+      "postedAt": "2026-12-21T21:45:55.993Z",
       "firstIndexedAt": "2026-12-22T04:15:48.630Z",
       "url": "https://www.dreamworkhq.com/job/62ca1245-afa4-4665-9b51-211082f44ac3?utm_source=github&utm_campaign=gh-python-developer-jobs"
-    },
-    {
-      "id": "7c5c0495-c4c6-4e00-9181-b6756c6dbdc5",
-      "title": "Backend Engineer (Python/FastAPI)",
-      "company": "Turing",
-      "companyDomain": "turing.com",
-      "location": "New York, New York, 10009 United States",
-      "remoteType": "remote",
-      "salaryMin": 416000,
-      "salaryMax": 624000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-21T12:43:18.000Z",
-      "firstIndexedAt": "2026-12-22T02:33:52.128Z",
-      "url": "https://www.dreamworkhq.com/job/7c5c0495-c4c6-4e00-9181-b6756c6dbdc5?utm_source=github&utm_campaign=gh-python-developer-jobs"
-    },
-    {
-      "id": "31ef789c-60ce-4b2b-a5fa-bd170765acf7",
-      "title": "Senior Python Full Stack Developer - FastAPI, PostgreSQL",
-      "company": "EPAM",
-      "companyDomain": "epam.com",
-      "location": "Chennai, Bangalore, India",
-      "remoteType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-21T09:54:53.000Z",
-      "firstIndexedAt": "2026-12-22T02:33:25.399Z",
-      "url": "https://www.dreamworkhq.com/job/31ef789c-60ce-4b2b-a5fa-bd170765acf7?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
     {
       "id": "40f71d3d-40f6-404b-bf8e-3cc15e8a2afb",
@@ -2930,41 +2945,11 @@
       "url": "https://www.dreamworkhq.com/job/b428ab2c-aa01-44cb-8def-8f22914805d8?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
     {
-      "id": "cf086088-c6ef-48f4-bce8-707315e8a3cd",
-      "title": "Sr Associate, Software Development Engineering(UNIX / C / Pro*C / Python)",
-      "company": "Fiserv",
-      "companyDomain": "fiserv.com",
-      "location": "Chennai, India",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-21T16:43:51.000Z",
-      "firstIndexedAt": "2026-12-22T02:31:37.704Z",
-      "url": "https://www.dreamworkhq.com/job/cf086088-c6ef-48f4-bce8-707315e8a3cd?utm_source=github&utm_campaign=gh-python-developer-jobs"
-    },
-    {
-      "id": "c169dc64-8a28-4a74-bf14-6ba939662372",
-      "title": "Engineer - Automation Engineer (Python/VBA + RPA + MS Office Automation)",
-      "company": "Flex",
-      "companyDomain": "flex.com",
-      "location": "Chennai, India",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-21T19:00:52.000Z",
-      "firstIndexedAt": "2026-12-22T02:30:39.124Z",
-      "url": "https://www.dreamworkhq.com/job/c169dc64-8a28-4a74-bf14-6ba939662372?utm_source=github&utm_campaign=gh-python-developer-jobs"
-    },
-    {
       "id": "1de8b416-761e-4cf2-800b-213272702cf0",
       "title": "Senior Python Engineer",
       "company": "GFR Technologies SE",
       "companyDomain": "gft.com",
-      "location": null,
+      "location": "Ho Chi Minh City, Vietnam; Hanoi, Vietnam",
       "remoteType": null,
       "salaryMin": null,
       "salaryMax": null,
@@ -2973,6 +2958,21 @@
       "postedAt": "2026-12-02T00:00:00.000Z",
       "firstIndexedAt": "2026-12-22T00:50:51.818Z",
       "url": "https://www.dreamworkhq.com/job/1de8b416-761e-4cf2-800b-213272702cf0?utm_source=github&utm_campaign=gh-python-developer-jobs"
+    },
+    {
+      "id": "5bf5f855-f75d-4c38-b265-16652e024e3a",
+      "title": "Senior Python Engineer",
+      "company": "GFR Technologies SE",
+      "companyDomain": "gft.com",
+      "location": null,
+      "remoteType": "hybrid",
+      "salaryMin": 45000,
+      "salaryMax": 69000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-10-05T00:00:00.000Z",
+      "firstIndexedAt": "2026-12-22T00:50:51.818Z",
+      "url": "https://www.dreamworkhq.com/job/5bf5f855-f75d-4c38-b265-16652e024e3a?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
     {
       "id": "638469e3-7355-4140-96b1-b84437c2b231",
@@ -3024,7 +3024,7 @@
       "title": "Senior Backend Developer (Java, Python)",
       "company": "GFR Technologies SE",
       "companyDomain": "gft.com",
-      "location": null,
+      "location": "Hanoi, Vietnam; Ho Chi Minh City, Vietnam",
       "remoteType": null,
       "salaryMin": null,
       "salaryMax": null,
@@ -3174,7 +3174,7 @@
       "title": "Python Developer",
       "company": "Incedo",
       "companyDomain": "incedoinc.com",
-      "location": null,
+      "location": "Gurugram, Haryana, India",
       "remoteType": null,
       "salaryMin": null,
       "salaryMax": null,
@@ -3470,6 +3470,21 @@
       "url": "https://www.dreamworkhq.com/job/7b28b238-11ad-410b-b8eb-1950f40c9e5f?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
     {
+      "id": "b4888b6a-b11e-4ca7-bcec-3592fc8c801f",
+      "title": "Sr Associate, Software Development Engineering(UNIX / C / Pro*C / Python)",
+      "company": "Fiserv",
+      "companyDomain": "fiserv.com",
+      "location": "Chennai, India",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-21T10:27:38.626Z",
+      "firstIndexedAt": "2026-12-21T10:56:09.264Z",
+      "url": "https://www.dreamworkhq.com/job/b4888b6a-b11e-4ca7-bcec-3592fc8c801f?utm_source=github&utm_campaign=gh-python-developer-jobs"
+    },
+    {
       "id": "6f4f6804-5f24-496b-bed4-651430248f74",
       "title": "Senior Agentic AI Engineer (Python)_Boston",
       "company": "Photon",
@@ -3513,36 +3528,6 @@
       "postedAt": "2026-12-21T00:00:00.000Z",
       "firstIndexedAt": "2026-12-21T08:01:42.498Z",
       "url": "https://www.dreamworkhq.com/job/43c52683-1483-484e-9ce7-dc74e88264c2?utm_source=github&utm_campaign=gh-python-developer-jobs"
-    },
-    {
-      "id": "cafb7c34-19e6-4836-a4b9-e7f9cac449e8",
-      "title": "Python Lead",
-      "company": "Persistent Systems",
-      "companyDomain": "persistent.com",
-      "location": "PUNE",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-20T19:59:09.000Z",
-      "firstIndexedAt": "2026-12-21T02:32:17.648Z",
-      "url": "https://www.dreamworkhq.com/job/cafb7c34-19e6-4836-a4b9-e7f9cac449e8?utm_source=github&utm_campaign=gh-python-developer-jobs"
-    },
-    {
-      "id": "ec93bc48-3699-4938-b71f-37e4e1e4a583",
-      "title": "Full-Stack Developer - AWS, React, Python",
-      "company": "The Giant Bullseye",
-      "companyDomain": null,
-      "location": "Remote",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-20T18:22:17.000Z",
-      "firstIndexedAt": "2026-12-21T02:32:17.648Z",
-      "url": "https://www.dreamworkhq.com/job/ec93bc48-3699-4938-b71f-37e4e1e4a583?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
     {
       "id": "c92cec14-ee00-4cda-bcd5-a6aca0931b50",
@@ -3795,7 +3780,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-20T06:46:45.929Z",
+      "postedAt": "2026-12-20T07:03:05.322Z",
       "firstIndexedAt": "2026-12-19T04:32:47.354Z",
       "url": "https://www.dreamworkhq.com/job/14b90b9d-d70f-4a5f-9da1-e9806c6e85fd?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -3915,7 +3900,7 @@
       "salaryMax": 184800,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-18T17:39:52.627Z",
+      "postedAt": "2026-12-18T17:51:36.173Z",
       "firstIndexedAt": "2026-12-18T19:49:22.221Z",
       "url": "https://www.dreamworkhq.com/job/cb34920b-5a5d-4527-9b99-69d9e3a4d77f?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -3975,7 +3960,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-19T07:31:59.380Z",
+      "postedAt": "2026-12-19T07:46:52.117Z",
       "firstIndexedAt": "2026-12-18T16:05:28.778Z",
       "url": "https://www.dreamworkhq.com/job/5d8e9c67-425b-4078-9b16-f42d3a5efa49?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -3990,7 +3975,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-19T07:31:59.380Z",
+      "postedAt": "2026-12-19T07:46:51.312Z",
       "firstIndexedAt": "2026-12-18T16:05:28.778Z",
       "url": "https://www.dreamworkhq.com/job/d6eff0a2-9672-41df-b42c-ee98512ad44a?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -4290,7 +4275,7 @@
       "salaryMax": 212850,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-17T21:04:13.990Z",
+      "postedAt": "2026-12-17T21:26:52.238Z",
       "firstIndexedAt": "2026-12-18T01:38:45.740Z",
       "url": "https://www.dreamworkhq.com/job/5f1c1115-ff6e-43b5-bcbf-ce74ed02977c?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -4305,7 +4290,7 @@
       "salaryMax": 212850,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-17T21:04:13.990Z",
+      "postedAt": "2026-12-17T21:26:52.238Z",
       "firstIndexedAt": "2026-12-18T01:38:45.740Z",
       "url": "https://www.dreamworkhq.com/job/9bd1b7c7-cb5d-46b2-971a-eb57a6b20749?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -4485,7 +4470,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-18T07:33:29.709Z",
+      "postedAt": "2026-12-17T18:54:21.449Z",
       "firstIndexedAt": "2026-12-17T12:33:12.826Z",
       "url": "https://www.dreamworkhq.com/job/57e33bbe-e0ab-43d6-a79f-81fd37014c05?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -4500,7 +4485,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-18T07:33:29.709Z",
+      "postedAt": "2026-12-17T18:54:21.449Z",
       "firstIndexedAt": "2026-12-17T12:33:12.826Z",
       "url": "https://www.dreamworkhq.com/job/81e63f81-8df9-4185-828e-2f0d98566697?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -4530,7 +4515,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-18T06:52:35.330Z",
+      "postedAt": "2026-12-18T07:17:01.534Z",
       "firstIndexedAt": "2026-12-17T11:33:00.613Z",
       "url": "https://www.dreamworkhq.com/job/4598e432-3e13-48e4-9981-e9284a9bd62f?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -4545,7 +4530,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-18T06:52:35.330Z",
+      "postedAt": "2026-12-18T07:17:01.534Z",
       "firstIndexedAt": "2026-12-17T11:33:00.613Z",
       "url": "https://www.dreamworkhq.com/job/5002ab72-bc39-40a4-a2ca-4a236c008392?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -4560,7 +4545,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-18T06:52:35.330Z",
+      "postedAt": "2026-12-18T07:17:01.534Z",
       "firstIndexedAt": "2026-12-17T11:33:00.613Z",
       "url": "https://www.dreamworkhq.com/job/f6c73645-ffdc-41e6-af95-ad27615f916f?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -4590,7 +4575,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-18T07:33:29.710Z",
+      "postedAt": "2026-12-17T18:54:21.449Z",
       "firstIndexedAt": "2026-12-17T05:44:41.051Z",
       "url": "https://www.dreamworkhq.com/job/549522f8-abfa-40bf-b1a4-bc584df370b7?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -4608,21 +4593,6 @@
       "postedAt": "2026-12-17T03:01:53.392Z",
       "firstIndexedAt": "2026-12-17T03:33:16.943Z",
       "url": "https://www.dreamworkhq.com/job/87d24df1-d9e9-4d20-b085-81976672d9c4?utm_source=github&utm_campaign=gh-python-developer-jobs"
-    },
-    {
-      "id": "1a7e76e0-4a28-477f-a2d6-76f3ce7d3423",
-      "title": "Senior Backend Engineer – AWS / Node.js / Python",
-      "company": "Inabia Software & Consulting",
-      "companyDomain": "inabia.com",
-      "location": "Bellevue, WA",
-      "remoteType": "onsite",
-      "salaryMin": 145600,
-      "salaryMax": 145600,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-16T00:51:20.000Z",
-      "firstIndexedAt": "2026-12-17T02:49:27.813Z",
-      "url": "https://www.dreamworkhq.com/job/1a7e76e0-4a28-477f-a2d6-76f3ce7d3423?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
     {
       "id": "5e0e57af-78cc-4e0a-9ce0-84335a25395e",
@@ -4830,7 +4800,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-17T07:33:29.710Z",
+      "postedAt": "2026-12-16T18:54:21.449Z",
       "firstIndexedAt": "2026-12-16T16:42:24.958Z",
       "url": "https://www.dreamworkhq.com/job/e59d40a4-270f-4c38-b35f-ff2e20b13307?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -4905,7 +4875,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-16T21:04:13.990Z",
+      "postedAt": "2026-12-16T21:26:52.238Z",
       "firstIndexedAt": "2026-12-16T14:11:44.753Z",
       "url": "https://www.dreamworkhq.com/job/b455fd88-e1de-499e-8fa3-5e04b9ac34f7?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -4965,7 +4935,7 @@
       "salaryMax": 54000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-26T00:00:00.000Z",
+      "postedAt": "2026-12-28T00:00:00.000Z",
       "firstIndexedAt": "2026-12-16T12:02:35.599Z",
       "url": "https://www.dreamworkhq.com/job/2029b507-d95d-4fbb-a5e1-1830ad0c684f?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -5310,7 +5280,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-15T17:18:06.901Z",
+      "postedAt": "2026-12-15T18:51:03.172Z",
       "firstIndexedAt": "2026-12-15T16:49:02.591Z",
       "url": "https://www.dreamworkhq.com/job/cd21499e-8a50-41db-b8e7-1051cfcb84a9?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -5565,7 +5535,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-15T19:34:33.604Z",
+      "postedAt": "2026-12-15T17:04:13.470Z",
       "firstIndexedAt": "2026-12-15T02:00:24.481Z",
       "url": "https://www.dreamworkhq.com/job/fd67a09f-0b96-41d6-9eec-d880a37980ec?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -5583,21 +5553,6 @@
       "postedAt": "2026-12-14T00:00:00.000Z",
       "firstIndexedAt": "2026-12-14T23:47:32.689Z",
       "url": "https://www.dreamworkhq.com/job/d4ed1f0b-bf43-4c50-89d4-2f78db0b8092?utm_source=github&utm_campaign=gh-python-developer-jobs"
-    },
-    {
-      "id": "8d0fb63d-020c-4177-afb2-e72d3c0f677c",
-      "title": "python developer con AI - ingles avanzado",
-      "company": "ZEMSANIA COLOMBIA SAS",
-      "companyDomain": "ditu.com.co",
-      "location": "Bogotá, D.C., Bogotá, D.C., Colombia",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-14T00:00:00.000Z",
-      "firstIndexedAt": "2026-12-14T18:48:28.566Z",
-      "url": "https://www.dreamworkhq.com/job/8d0fb63d-020c-4177-afb2-e72d3c0f677c?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
     {
       "id": "10260067-44bf-4f36-9bab-ccb5b26f5141",
@@ -5745,7 +5700,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-18T06:49:03.966Z",
+      "postedAt": "2026-12-18T07:01:34.992Z",
       "firstIndexedAt": "2026-12-12T17:54:13.569Z",
       "url": "https://www.dreamworkhq.com/job/9af67186-6236-4f3a-8811-d0903c4ddf4b?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -5820,7 +5775,7 @@
       "salaryMax": 213500,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T06:48:05.811Z",
+      "postedAt": "2026-12-10T10:54:44.095Z",
       "firstIndexedAt": "2026-12-12T03:04:16.531Z",
       "url": "https://www.dreamworkhq.com/job/e4212984-4d03-4449-8660-0b6533861fb6?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -5910,7 +5865,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-12T07:33:29.710Z",
+      "postedAt": "2026-12-11T18:54:21.449Z",
       "firstIndexedAt": "2026-12-12T00:32:29.773Z",
       "url": "https://www.dreamworkhq.com/job/e5ce5c12-4992-47dc-a50b-79097d5e2c13?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -5940,7 +5895,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-12T07:34:31.122Z",
+      "postedAt": "2026-12-11T17:39:59.035Z",
       "firstIndexedAt": "2026-12-11T20:31:26.534Z",
       "url": "https://www.dreamworkhq.com/job/05dea9a8-33b0-45b3-b36b-2032adc41cd5?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -5955,7 +5910,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-12T07:34:31.122Z",
+      "postedAt": "2026-12-11T17:39:59.035Z",
       "firstIndexedAt": "2026-12-11T20:31:26.534Z",
       "url": "https://www.dreamworkhq.com/job/57b5cab1-2bcc-4181-962c-5e16d82823a1?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -6240,7 +6195,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-12T01:50:29.498Z",
+      "postedAt": "2026-12-12T02:05:16.102Z",
       "firstIndexedAt": "2026-12-10T18:11:54.230Z",
       "url": "https://www.dreamworkhq.com/job/c906d54a-f40c-4a2e-9ecf-c5521c45ace1?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -6360,7 +6315,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T00:52:54.764Z",
+      "postedAt": "2026-12-11T01:02:36.266Z",
       "firstIndexedAt": "2026-12-10T12:08:11.672Z",
       "url": "https://www.dreamworkhq.com/job/49256523-46a9-439e-86c2-6c106a326052?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -6423,21 +6378,6 @@
       "postedAt": "2026-12-10T08:53:58.042Z",
       "firstIndexedAt": "2026-12-10T10:17:59.976Z",
       "url": "https://www.dreamworkhq.com/job/2b959048-776b-49bb-9de5-dc07f0cbd696?utm_source=github&utm_campaign=gh-python-developer-jobs"
-    },
-    {
-      "id": "0f3eb5f0-ac30-428b-928a-54e29a4bab3b",
-      "title": "DevSecOps / Python Engineer",
-      "company": "Edgewaterit",
-      "companyDomain": "mantech.com",
-      "location": "US",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2024-12-17T08:17:26.750Z",
-      "firstIndexedAt": "2026-12-10T09:00:37.580Z",
-      "url": "https://www.dreamworkhq.com/job/0f3eb5f0-ac30-428b-928a-54e29a4bab3b?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
     {
       "id": "e873a1c1-e60f-46c5-b88b-067ee20ac45f",
@@ -6525,7 +6465,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T16:48:24.980Z",
+      "postedAt": "2026-12-10T08:17:42.567Z",
       "firstIndexedAt": "2026-12-09T14:34:43.492Z",
       "url": "https://www.dreamworkhq.com/job/52117484-4349-4781-9cb9-5e1e03eecc16?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -6600,7 +6540,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T06:46:45.929Z",
+      "postedAt": "2026-12-09T07:03:05.322Z",
       "firstIndexedAt": "2026-12-09T08:56:06.016Z",
       "url": "https://www.dreamworkhq.com/job/8ca4e8d7-b0ce-422b-92a9-5fcaa3f83239?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -6615,7 +6555,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-09T07:33:29.434Z",
+      "postedAt": "2026-12-08T18:54:21.450Z",
       "firstIndexedAt": "2026-12-09T01:07:00.307Z",
       "url": "https://www.dreamworkhq.com/job/34d102f6-36fd-40cf-a1f3-635028206b62?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -6675,7 +6615,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T21:04:13.990Z",
+      "postedAt": "2026-12-09T21:26:52.238Z",
       "firstIndexedAt": "2026-12-08T23:26:03.538Z",
       "url": "https://www.dreamworkhq.com/job/c7490c70-a569-4372-adff-1613ac107edc?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -6855,7 +6795,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T16:36:47.348Z",
+      "postedAt": "2026-12-08T18:45:55.123Z",
       "firstIndexedAt": "2026-12-08T16:48:08.219Z",
       "url": "https://www.dreamworkhq.com/job/66bb3912-4085-40c1-a233-0c9ab4782ee2?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -6915,7 +6855,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-09T01:02:12.974Z",
+      "postedAt": "2026-12-09T01:17:15.506Z",
       "firstIndexedAt": "2026-12-08T16:09:08.859Z",
       "url": "https://www.dreamworkhq.com/job/2df62c3d-6f69-4538-9ea7-4b9fe3539332?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -7095,7 +7035,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-09T07:33:29.710Z",
+      "postedAt": "2026-12-08T18:54:21.450Z",
       "firstIndexedAt": "2026-12-07T19:35:23.003Z",
       "url": "https://www.dreamworkhq.com/job/8426f690-d6ae-4ce6-9de0-2f571e23fa4d?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -7110,7 +7050,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T07:33:29.710Z",
+      "postedAt": "2026-12-08T18:54:21.450Z",
       "firstIndexedAt": "2026-12-07T19:35:20.667Z",
       "url": "https://www.dreamworkhq.com/job/c4fbe694-5298-4fe9-a29e-d2b3674e6ba7?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -7295,21 +7235,6 @@
       "url": "https://www.dreamworkhq.com/job/448cb645-89a5-421a-b4ac-ba630e9a97d4?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
     {
-      "id": "d5d83dd5-ca5c-45ab-ac11-ba32fab5c7a9",
-      "title": "Lead Analytics Engineer, SQL, Python, Snowflake",
-      "company": "Corriculo Ltd",
-      "companyDomain": "corriculo.com",
-      "location": "M607RA",
-      "remoteType": "hybrid",
-      "salaryMin": 92000,
-      "salaryMax": 106000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-17T00:00:00.000Z",
-      "firstIndexedAt": "2026-12-06T07:47:29.758Z",
-      "url": "https://www.dreamworkhq.com/job/d5d83dd5-ca5c-45ab-ac11-ba32fab5c7a9?utm_source=github&utm_campaign=gh-python-developer-jobs"
-    },
-    {
       "id": "26d1feff-d2b8-4aa2-8689-520b3ee7a17b",
       "title": "GCP/Python Data Engineer (French Speaker) | BPCE-SI",
       "company": "Natixis in Portugal",
@@ -7395,7 +7320,7 @@
       "salaryMax": 157300,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T21:04:13.990Z",
+      "postedAt": "2026-12-04T21:26:52.238Z",
       "firstIndexedAt": "2026-12-05T01:31:22.878Z",
       "url": "https://www.dreamworkhq.com/job/7189a690-c5aa-4928-a7ca-f70ee7d57673?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -7425,7 +7350,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T01:35:30.994Z",
+      "postedAt": "2026-12-08T01:50:00.045Z",
       "firstIndexedAt": "2026-12-04T20:10:16.972Z",
       "url": "https://www.dreamworkhq.com/job/e518a3f1-32a7-4a7a-8dc5-2426234d2815?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -7535,21 +7460,6 @@
       "url": "https://www.dreamworkhq.com/job/aa99c424-b218-4e3c-96b4-12f389f83fdb?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
     {
-      "id": "09af2647-4d2e-456a-9c8d-100eaf241f7a",
-      "title": "Senior Staff Engineer (Python + Soda Core)",
-      "company": "Nagarro",
-      "companyDomain": "nagarro.com",
-      "location": "Hyderabad, , India",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T05:54:03.268Z",
-      "firstIndexedAt": "2026-12-03T17:18:34.659Z",
-      "url": "https://www.dreamworkhq.com/job/09af2647-4d2e-456a-9c8d-100eaf241f7a?utm_source=github&utm_campaign=gh-python-developer-jobs"
-    },
-    {
       "id": "41d58d41-c5ab-4ed0-b1c2-8cbb2741e11c",
       "title": "Développeur Python IA - F/H",
       "company": "Scalian",
@@ -7605,7 +7515,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-04T07:33:29.711Z",
+      "postedAt": "2026-12-03T18:54:21.450Z",
       "firstIndexedAt": "2026-12-03T15:09:13.702Z",
       "url": "https://www.dreamworkhq.com/job/e9b21fb0-dd95-4549-aea8-43959d6eb2c4?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -7620,7 +7530,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-03T17:03:43.856Z",
+      "postedAt": "2026-12-03T17:18:04.455Z",
       "firstIndexedAt": "2026-12-03T14:52:06.385Z",
       "url": "https://www.dreamworkhq.com/job/c6a239e9-3bf5-49b1-8354-37f64467b823?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -7895,21 +7805,6 @@
       "url": "https://www.dreamworkhq.com/job/8d5c23f8-34ab-4e32-b9b7-7f2b4298605f?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
     {
-      "id": "e07f8d7e-6f45-40e0-b774-ada3a232dd2e",
-      "title": "Manager - Automation Engineering (RPA/Python)",
-      "company": "Marinerfinance",
-      "companyDomain": "marinerfinance.com",
-      "location": "Nottingham, MD, US",
-      "remoteType": "onsite",
-      "salaryMin": 133837,
-      "salaryMax": 172541,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-01T05:00:00.000Z",
-      "firstIndexedAt": "2026-12-02T16:17:07.621Z",
-      "url": "https://www.dreamworkhq.com/job/e07f8d7e-6f45-40e0-b774-ada3a232dd2e?utm_source=github&utm_campaign=gh-python-developer-jobs"
-    },
-    {
       "id": "0ed33a63-8d0c-4f9e-8aed-04f4b8f59347",
       "title": "Software Engineer – Python | Data Center Networking, Kubernetes, Virtualization & Test Automation - 8 to 10 years",
       "company": "Cisco",
@@ -7920,7 +7815,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T07:33:29.711Z",
+      "postedAt": "2026-12-02T18:54:21.450Z",
       "firstIndexedAt": "2026-12-02T15:52:49.336Z",
       "url": "https://www.dreamworkhq.com/job/0ed33a63-8d0c-4f9e-8aed-04f4b8f59347?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -7995,7 +7890,7 @@
       "salaryMax": 56000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-01T17:01:17.021Z",
+      "postedAt": "2026-12-01T17:20:14.056Z",
       "firstIndexedAt": "2026-12-02T09:01:27.082Z",
       "url": "https://www.dreamworkhq.com/job/f3ab529f-5163-4b1d-9c79-2eae79982b6a?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -8070,7 +7965,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-03T07:33:29.711Z",
+      "postedAt": "2026-12-02T18:54:21.450Z",
       "firstIndexedAt": "2026-12-02T05:05:47.174Z",
       "url": "https://www.dreamworkhq.com/job/153d1556-d8c6-4899-8520-f3a14c8e832a?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -8085,7 +7980,7 @@
       "salaryMax": 155000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-22T14:01:53.014Z",
+      "postedAt": "2026-12-22T17:35:19.521Z",
       "firstIndexedAt": "2026-12-02T02:41:40.922Z",
       "url": "https://www.dreamworkhq.com/job/19fbd756-2533-4e2a-bcc4-b12de828b8a7?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -8100,7 +7995,7 @@
       "salaryMax": 175000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-22T14:01:53.014Z",
+      "postedAt": "2026-12-22T17:35:19.521Z",
       "firstIndexedAt": "2026-12-02T02:41:40.922Z",
       "url": "https://www.dreamworkhq.com/job/4d73c1fd-d8e8-42aa-a151-cd5ea27da6e7?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -8115,7 +8010,7 @@
       "salaryMax": 184800,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-01T17:39:52.565Z",
+      "postedAt": "2026-12-01T17:51:36.592Z",
       "firstIndexedAt": "2026-12-02T01:17:17.370Z",
       "url": "https://www.dreamworkhq.com/job/b76ff616-8b7f-4f99-9888-a82ccb14dcd7?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -8193,21 +8088,6 @@
       "postedAt": "2026-11-30T15:16:31.670Z",
       "firstIndexedAt": "2026-12-01T17:02:34.540Z",
       "url": "https://www.dreamworkhq.com/job/0dd44c7a-28ca-479b-9f92-04581c7a47b1?utm_source=github&utm_campaign=gh-python-developer-jobs"
-    },
-    {
-      "id": "1b45b0d6-ae82-41c4-9c41-83725a75437e",
-      "title": "Full Stack Developer(React, Python & AWS)",
-      "company": "Miratech",
-      "companyDomain": "miratechgroup.com",
-      "location": "Bengaluru, KA, India",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-30T15:16:04.348Z",
-      "firstIndexedAt": "2026-12-01T17:02:34.540Z",
-      "url": "https://www.dreamworkhq.com/job/1b45b0d6-ae82-41c4-9c41-83725a75437e?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
     {
       "id": "da7963e0-4a5f-488b-b18a-57886afcc96f",
@@ -8325,7 +8205,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-02T04:16:39.872Z",
+      "postedAt": "2026-12-01T21:16:49.848Z",
       "firstIndexedAt": "2026-12-01T07:16:48.257Z",
       "url": "https://www.dreamworkhq.com/job/22d0a692-4160-422b-997e-64bd849eb098?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -8340,7 +8220,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-02T07:33:29.711Z",
+      "postedAt": "2026-12-01T18:54:21.450Z",
       "firstIndexedAt": "2026-12-01T06:33:15.063Z",
       "url": "https://www.dreamworkhq.com/job/39e72fba-ef11-44c4-a09e-31bf2e88bbb6?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -8355,7 +8235,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-02T07:33:29.711Z",
+      "postedAt": "2026-12-01T18:54:21.450Z",
       "firstIndexedAt": "2026-12-01T06:33:15.063Z",
       "url": "https://www.dreamworkhq.com/job/596599c2-c4c6-4b7d-a5ef-c228c47ab439?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -8370,7 +8250,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-02T07:33:29.711Z",
+      "postedAt": "2026-12-01T18:54:21.450Z",
       "firstIndexedAt": "2026-12-01T06:33:15.063Z",
       "url": "https://www.dreamworkhq.com/job/938ccc55-9899-4d09-a75d-8231a463512f?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -8385,7 +8265,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-02T07:33:29.711Z",
+      "postedAt": "2026-12-01T18:54:21.450Z",
       "firstIndexedAt": "2026-12-01T05:17:15.291Z",
       "url": "https://www.dreamworkhq.com/job/0df426df-3fc8-46df-971b-ed0397cca9af?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -8400,7 +8280,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-03T16:48:24.216Z",
+      "postedAt": "2026-12-03T08:17:42.567Z",
       "firstIndexedAt": "2026-12-01T03:16:43.440Z",
       "url": "https://www.dreamworkhq.com/job/b6b8be1f-d882-485b-ba55-8c99bfc6a637?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -8520,7 +8400,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-01T07:33:29.711Z",
+      "postedAt": "2026-11-30T18:54:21.450Z",
       "firstIndexedAt": "2026-11-30T14:34:57.236Z",
       "url": "https://www.dreamworkhq.com/job/e4d11090-b977-4736-b6ae-52a20723606a?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -8535,7 +8415,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-01T07:33:29.711Z",
+      "postedAt": "2026-11-30T18:54:21.450Z",
       "firstIndexedAt": "2026-11-30T14:34:54.653Z",
       "url": "https://www.dreamworkhq.com/job/14b02aa9-2fca-47e4-8ed1-6b01c3b50e1a?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -8550,7 +8430,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-01T07:33:29.711Z",
+      "postedAt": "2026-11-30T18:54:21.450Z",
       "firstIndexedAt": "2026-11-30T14:34:54.653Z",
       "url": "https://www.dreamworkhq.com/job/14f66f1d-37bc-48d0-abe4-fdca3993fade?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -8565,7 +8445,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-03T07:33:29.711Z",
+      "postedAt": "2026-12-02T18:54:21.450Z",
       "firstIndexedAt": "2026-11-30T14:34:54.653Z",
       "url": "https://www.dreamworkhq.com/job/d18eed0f-12dd-4ec4-88df-025b830f2b63?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -8730,7 +8610,7 @@
       "salaryMax": 106000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-27T18:30:58.899Z",
+      "postedAt": "2026-11-27T18:46:27.921Z",
       "firstIndexedAt": "2026-11-27T20:01:02.486Z",
       "url": "https://www.dreamworkhq.com/job/1b628649-73fa-4141-9f08-5ee4f6f7eece?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -8820,7 +8700,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-28T07:33:29.711Z",
+      "postedAt": "2026-11-27T21:47:38.473Z",
       "firstIndexedAt": "2026-11-27T13:35:22.000Z",
       "url": "https://www.dreamworkhq.com/job/3587f3c0-4a4f-445a-a1aa-ce998c0a1c71?utm_source=github&utm_campaign=gh-python-developer-jobs"
     },
@@ -9003,6 +8883,126 @@
       "postedAt": "2026-10-14T15:07:24.534Z",
       "firstIndexedAt": "2026-11-27T02:09:22.513Z",
       "url": "https://www.dreamworkhq.com/job/4d2c24fb-fac5-45ce-87cd-3907ffee38af?utm_source=github&utm_campaign=gh-python-developer-jobs"
+    },
+    {
+      "id": "47d404fa-cb25-4feb-9ccc-f5dd740186c4",
+      "title": "Python Developer",
+      "company": "Accenture",
+      "companyDomain": "accenture.com",
+      "location": "Ho ChiMinh, Viettel Building",
+      "remoteType": "hybrid",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": null,
+      "firstIndexedAt": "2026-11-26T23:32:45.516Z",
+      "url": "https://www.dreamworkhq.com/job/47d404fa-cb25-4feb-9ccc-f5dd740186c4?utm_source=github&utm_campaign=gh-python-developer-jobs"
+    },
+    {
+      "id": "71d0ea00-8550-4ab3-b132-6fd4fd75e04f",
+      "title": "Senior Amazon Connect Developer (Python and Bedrock)",
+      "company": "Miratech",
+      "companyDomain": "miratechgroup.com",
+      "location": "Гімачал-Прадеш, , India",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-26T15:39:27.294Z",
+      "firstIndexedAt": "2026-11-26T22:45:52.826Z",
+      "url": "https://www.dreamworkhq.com/job/71d0ea00-8550-4ab3-b132-6fd4fd75e04f?utm_source=github&utm_campaign=gh-python-developer-jobs"
+    },
+    {
+      "id": "02c41401-af99-46ea-a548-0c6ca86eb66f",
+      "title": "Senior Amazon Connect Developer (Python and Bedrock)",
+      "company": "Miratech",
+      "companyDomain": "miratechgroup.com",
+      "location": "Uttar Pradesh, , India",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-26T18:31:22.457Z",
+      "firstIndexedAt": "2026-11-26T22:45:50.244Z",
+      "url": "https://www.dreamworkhq.com/job/02c41401-af99-46ea-a548-0c6ca86eb66f?utm_source=github&utm_campaign=gh-python-developer-jobs"
+    },
+    {
+      "id": "15f61590-be45-43a0-80e4-250a324574db",
+      "title": "Senior Amazon Connect Developer (Python and Bedrock)",
+      "company": "Miratech",
+      "companyDomain": "miratechgroup.com",
+      "location": "Punjab, , India",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-26T18:27:42.967Z",
+      "firstIndexedAt": "2026-11-26T22:45:50.244Z",
+      "url": "https://www.dreamworkhq.com/job/15f61590-be45-43a0-80e4-250a324574db?utm_source=github&utm_campaign=gh-python-developer-jobs"
+    },
+    {
+      "id": "17ffa96b-908f-49d8-b793-85b7bd813a05",
+      "title": "Senior Amazon Connect Developer (Python and Bedrock)",
+      "company": "Miratech",
+      "companyDomain": "miratechgroup.com",
+      "location": "Telangana, , India",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-26T18:36:25.466Z",
+      "firstIndexedAt": "2026-11-26T22:45:50.244Z",
+      "url": "https://www.dreamworkhq.com/job/17ffa96b-908f-49d8-b793-85b7bd813a05?utm_source=github&utm_campaign=gh-python-developer-jobs"
+    },
+    {
+      "id": "1efd2964-c4b7-44e4-8ef9-86653fe83c78",
+      "title": "Senior Amazon Connect Developer (Python and Bedrock)",
+      "company": "Miratech",
+      "companyDomain": "miratechgroup.com",
+      "location": "Andaman and Nicobar Islands, , India",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-26T18:42:19.453Z",
+      "firstIndexedAt": "2026-11-26T22:45:50.244Z",
+      "url": "https://www.dreamworkhq.com/job/1efd2964-c4b7-44e4-8ef9-86653fe83c78?utm_source=github&utm_campaign=gh-python-developer-jobs"
+    },
+    {
+      "id": "26334195-8ced-45ca-971b-9ae6ddcc1944",
+      "title": "Senior Amazon Connect Developer (Python and Bedrock)",
+      "company": "Miratech",
+      "companyDomain": "miratechgroup.com",
+      "location": "Haryana, , India",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-26T18:29:23.250Z",
+      "firstIndexedAt": "2026-11-26T22:45:50.244Z",
+      "url": "https://www.dreamworkhq.com/job/26334195-8ced-45ca-971b-9ae6ddcc1944?utm_source=github&utm_campaign=gh-python-developer-jobs"
+    },
+    {
+      "id": "2ad8a8cb-8631-459c-b6e9-fe201b205278",
+      "title": "Senior Amazon Connect Developer (Python and Bedrock)",
+      "company": "Miratech",
+      "companyDomain": "miratechgroup.com",
+      "location": "Gujarat, , India",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-26T18:47:06.985Z",
+      "firstIndexedAt": "2026-11-26T22:45:50.244Z",
+      "url": "https://www.dreamworkhq.com/job/2ad8a8cb-8631-459c-b6e9-fe201b205278?utm_source=github&utm_campaign=gh-python-developer-jobs"
     }
   ]
 }
